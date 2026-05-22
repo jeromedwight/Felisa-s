@@ -1,0 +1,22 @@
+[{
+  "_id": {
+    "$oid": "69f6e7cd28e0aec261dc1ae6"
+  },
+  "name": "Admin",
+  "email": "admin@felisas.com",
+  "password": "$2a$10$QAFFNsOlQiaiTu5KkuSSjOOimyAZlcaNBFUfJDuTv5eFjeIMZajlq",
+  "image": "",
+  "role": "admin",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a05eb3a106e87a25e6fdb9e"
+  },
+  "name": "Jerome",
+  "email": "admin@felisas.comm",
+  "password": "$2a$10$pSk8/ItyWPLLHv5yJGosLOaB2mD6mbGD/wY9GVINsJZTnc9NEs/uy",
+  "image": "",
+  "role": "admin",
+  "__v": 0
+}]

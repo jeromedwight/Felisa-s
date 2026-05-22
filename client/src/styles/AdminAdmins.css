@@ -1,0 +1,66 @@
+/* Admin Admins Page Styles */
+.admin-admins-page {
+  padding: 20px;
+}
+
+.admin-admins-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.admin-admins-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #f5f0e8;
+}
+
+.admin-admins-add-button {
+  background: #c8a96e;
+  color: #0d0d0d;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.admin-admins-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-admins-table th,
+.admin-admins-table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #3a2010;
+  color: #f5f0e8;
+}
+
+.admin-admins-table th {
+  background: #1a1a1a;
+}
+
+.admin-admins-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.admin-admins-edit-button,
+.admin-admins-delete-button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.admin-admins-edit-button {
+  background: #c8a96e;
+  color: #0d0d0d;
+}
+
+.admin-admins-delete-button {
+  background: #ff6b6b;
+  color: #fff;
+}

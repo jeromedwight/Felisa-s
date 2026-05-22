@@ -1,0 +1,290 @@
+[
+  {
+    "_id": "69fd78466fdf737a79579ee7",
+    "name": "Cafe Latte",
+    "description": "A smooth and creamy espresso-based drink made with steamed milk and a light layer of velvety foam. Rich in flavor yet gentle on the palate — the perfect everyday coffee for those who love a balanced, comforting cup.",
+    "priceHot": 120,
+    "priceOverIce": 130,
+    "category": "Caffeine Classics",
+    "image": "1778219078376-Cafe_au_lait.jpg"
+  },
+  {
+    "_id": "69fd79746fdf737a79579eeb",
+    "name": "Cappuccino",
+    "description": "A timeless Italian classic — equal parts espresso, steamed milk, and thick velvety foam. Bold enough to wake you up, smooth enough to savor slowly. The perfect balance in every sip.",
+    "priceHot": 120,
+    "priceOverIce": 130,
+    "category": "Caffeine Classics",
+    "image": "1778219380264-Cappuccino-Punch_EXPS_HPBZ16_19462_D05_24_2b.jpg"
+  },
+  {
+    "_id": "69fd7a386fdf737a79579eef",
+    "name": "Felisa's GOOD STUFF",
+    "description": "You asked, we delivered. This one's got everything — and we mean everything. A bold espresso base loaded with our secret lineup of flavors that just works. We can't explain it. You just have to try it.",
+    "priceHot": 150,
+    "priceOverIce": null,
+    "category": "Caffeine Classics",
+    "image": null
+  },
+  {
+    "_id": "69fd7ad36fdf737a79579efb",
+    "name": "French Vanilla",
+    "description": "Velvety espresso blended with the delicate sweetness of classic French vanilla — smooth, aromatic, and indulgently creamy. A timeless pairing that turns every cup into a little moment of luxury.",
+    "priceHot": 130,
+    "priceOverIce": 140,
+    "category": "Latte Symphony",
+    "image": "1778219731219-exps79249_WSD1999447A12_17_1b_WEB (1).jpg"
+  },
+  {
+    "_id": "69fd7b976fdf737a79579f03",
+    "name": "Roasted Almond",
+    "description": "Smooth espresso meets the warm, nutty richness of roasted almond — a comforting combination that feels like a warm hug in a cup. Sweet, earthy, and satisfying with every sip.",
+    "priceHot": 130,
+    "priceOverIce": 140,
+    "category": "Latte Symphony",
+    "image": "1778219927344-Roasted Almond_NoJar_Recipe_Grid View Desktop 468x468 (1).png"
+  },
+  {
+    "_id": "69fd7bf66fdf737a79579f07",
+    "name": "Spanish Latte",
+    "description": "Bold espresso meets sweet condensed milk, topped with steamed milk for a rich and creamy finish. Stronger than a latte, sweeter than you'd expect — dangerously easy to finish in one go.",
+    "priceHot": 130,
+    "priceOverIce": 140,
+    "category": "Latte Symphony",
+    "image": "1778220022177-Spanish-Latte-Recipe-5-640x853.jpg"
+  },
+  {
+    "_id": "69fd7c536fdf737a79579f0b",
+    "name": "Salted Caramel",
+    "description": "Rich espresso layered with velvety caramel and a whisper of sea salt — the perfect dance between sweet and savory. Indulgent, bold, and just the right amount of addictive.",
+    "priceHot": 140,
+    "priceOverIce": 150,
+    "category": "Latte Symphony",
+    "image": "1778220158677-salted-caramel-cream-cold-brew.jpeg"
+  },
+  {
+    "_id": "69fd7d086fdf737a79579f21",
+    "name": "Dark Mocha",
+    "description": "Intense espresso meets rich dark chocolate for a deep, bittersweet experience that hits different. Bold, indulgent, and unapologetically decadent — for those who like their coffee with a little drama.",
+    "priceHot": 140,
+    "priceOverIce": 150,
+    "category": "Latte Symphony",
+    "image": "1778220334443-nescafe-gold-dark-mocha-frappe-recipe-banner_1066x1066.png"
+  },
+  {
+    "_id": "69fd7d796fdf737a79579f37",
+    "name": "Mocha Caramel",
+    "description": "The best of both worlds — rich dark chocolate and smooth caramel swirled together with bold espresso. Sweet, deep, and impossibly satisfying. One sip and you'll understand why this one never leaves the menu.",
+    "priceHot": 140,
+    "priceOverIce": 150,
+    "category": "Latte Symphony",
+    "image": "1778220409583-salted-caramel-mocha-cream.jpg"
+  },
+  {
+    "_id": "69fd7dd36fdf737a79579f3b",
+    "name": "Cocoa Perfection",
+    "description": "Pure, velvety cocoa meets steamed milk in a drink that's as comforting as it is indulgent. No espresso, no shortcuts — just rich, smooth chocolate in its most perfect form. Exactly what the name promises.",
+    "priceHot": 140,
+    "priceOverIce": 150,
+    "category": "Refreshment Rhapsody",
+    "image": "1778220520178-Hot-cocoa-and-coffee_post_01-1.jpg"
+  },
+  {
+    "_id": "69fd7e6d6fdf737a79579f4a",
+    "name": "Red Velvet",
+    "description": "Inspired by the iconic cake — a luscious blend of rich cocoa and subtle vanilla with a striking deep red hue. Smooth, creamy, and just a little dramatic. Dessert in a cup, no fork required.\r\n\r\n",
+    "priceHot": null,
+    "priceOverIce": 150,
+    "category": "Refreshment Rhapsody",
+    "image": "1778220653105-C07DEB45-1F40-426D-99F4-A21A6A844F23_40b37f33-92c9-4c91-8939-4ff8e7eb1488.png"
+  },
+  {
+    "_id": "69fd7f246fdf737a79579f52",
+    "name": "Strawberry Chocolate",
+    "description": "Sweet, sun-ripened strawberry meets rich dark chocolate in a dreamy combination that's equal parts fruity and indulgent. Bright, bold, and beautifully balanced — like a chocolate-dipped strawberry, but make it a drink.",
+    "priceHot": null,
+    "priceOverIce": 150,
+    "category": "Refreshment Rhapsody",
+    "image": "1778220836609-chocolate-covered-strawberry-coffee-DSC_0584.jpg.webp"
+  },
+  {
+    "_id": "69fd7f716fdf737a79579f56",
+    "name": "Matcha Delight",
+    "description": "Premium ceremonial matcha meets creamy steamed milk for a drink that's earthy, smooth, and gently sweet. Vibrant green, naturally energizing, and surprisingly addictive — for those who like their calm with a little kick.",
+    "priceHot": 150,
+    "priceOverIce": 160,
+    "category": "Refreshment Rhapsody",
+    "image": "1778221192512-Screenshot 2026-05-08 141815.png"
+  },
+  {
+    "_id": "69fd805d6fdf737a79579f81",
+    "name": "Houjicha",
+    "description": "Roasted Japanese green tea slow-brewed to bring out its warm, toasty depth — naturally low in caffeine and rich in comfort. Earthy, mellow, and quietly sophisticated. The kind of drink that slows you down in the best way possible.",
+    "priceHot": 150,
+    "priceOverIce": 160,
+    "category": "Refreshment Rhapsody",
+    "image": "1778221227321-hojichalattecup-1.webp"
+  },
+  {
+    "_id": "69fd81106fdf737a79579f9e",
+    "name": "Joe Black (CocoH₂O)",
+    "description": "Cold brew espresso meets the natural sweetness of coconut water — a surprisingly refreshing combination that's light, hydrating, and quietly energizing. Nature's own energy drink, elevated.",
+    "priceHot": null,
+    "priceOverIce": 120,
+    "category": "Signature Sips",
+    "image": "1778221520103-Webppro_out_578b5e6be2fe5f42e43f850af13146a2-1024x576.webp"
+  },
+  {
+    "_id": "69fd81b56fdf737a79579fa6",
+    "name": "Long Black Gulaman",
+    "description": "Your classic long black taken up a notch — bold espresso poured over chewy gulaman pieces for a uniquely Filipino twist. Strong, slightly sweet, and satisfying down to the last cube.",
+    "priceHot": null,
+    "priceOverIce": 130,
+    "category": "Signature Sips",
+    "image": "1778221493434-Screenshot 2026-05-08 142432.png"
+  },
+  {
+    "_id": "69fd81f16fdf737a79579fb5",
+    "name": "Felisa's Choice",
+    "description": "Our house signature — a carefully crafted blend that captures everything Felisa's stands for. Rich espresso meets a secret combination of flavors, resulting in a cup that's uniquely ours. Once you try it, nothing else compares.",
+    "priceHot": 145,
+    "priceOverIce": 160,
+    "category": "Signature Sips",
+    "image": null
+  },
+  {
+    "_id": "69fd82386fdf737a79579fb9",
+    "name": "Cinnamon Oat",
+    "description": "Warm espresso blended with creamy oat milk and a dusting of cinnamon — comforting, subtly spiced, and naturally sweet. The drink that makes you feel like everything is going to be okay.",
+    "priceHot": 145,
+    "priceOverIce": 160,
+    "category": "Signature Sips",
+    "image": "1778221624169-oatmilk-honey-latte-cinnamon.jpg"
+  },
+  {
+    "_id": "69fd82d86fdf737a79579fc1",
+    "name": "Sweet Spectrum",
+    "description": "A vibrant medley of flavors that hits every note — sweet, creamy, and just a little mysterious. Every sip reveals something new. A crowd-pleaser that never gets old.",
+    "priceHot": 145,
+    "priceOverIce": 160,
+    "category": "Signature Sips",
+    "image": "1778221784391-step_5_-_pour_600x600.webp"
+  },
+  {
+    "_id": "69fd83416fdf737a79579fc9",
+    "name": "Midnight Infusion",
+    "description": "Dark, deep, and impossibly smooth — this one's brewed for the night owls. A bold espresso base infused with rich, complex flavors that linger long after the last sip. Best enjoyed after dark.",
+    "priceHot": 145,
+    "priceOverIce": 150,
+    "category": "Signature Sips",
+    "image": "1778222085257-Screenshot 2026-05-08 143424.png"
+  },
+  {
+    "_id": "69fd84426fdf737a79579fd8",
+    "name": "Silken Soya",
+    "description": "Espresso meets silky smooth soy milk for a drink that's rich, creamy, and dairy-free by choice — not compromise. Clean, smooth, and surprisingly full-bodied. Good for you never tasted this good.",
+    "priceHot": 145,
+    "priceOverIce": 160,
+    "category": "Signature Sips",
+    "image": "1778222185078-coffee-taho-latte-1024x1536.jpg"
+  },
+  {
+    "_id": "69fd84dc6fdf737a79579fee",
+    "name": "Espresso Royale",
+    "description": "A straight shot of our finest espresso, dressed up and ready for anything. Concentrated, aromatic, and intensely flavorful — this is espresso at its most regal. No milk, no fuss, just pure coffee royalty.",
+    "priceHot": null,
+    "priceOverIce": 160,
+    "category": "Signature Sips",
+    "image": "1778222300835-XFAOTDKA7KZDZZOLOXQ7OZOO.webp"
+  },
+  {
+    "_id": "69fd852c6fdf737a79579ff6",
+    "name": "Butterball",
+    "description": "Smooth espresso meets rich, buttery sweetness in a drink that's dangerously easy to love. Velvety, indulgent, and impossibly comforting — like your favorite dessert decided to become a coffee.",
+    "priceHot": 145,
+    "priceOverIce": 160,
+    "category": "Signature Sips",
+    "image": "1778222399758-coffee-project-butterball-pumpkin-spice.jpg"
+  },
+  {
+    "_id": "69fd85c16fdf737a7957a005",
+    "name": "FGnB Premier Tiramisu",
+    "description": "Felisa's take on the classic Italian dessert — layers of bold espresso and mascarpone-inspired creaminess in a single cup. Rich, elegant, and utterly irresistible. Dessert and coffee in one perfect sip.",
+    "priceHot": null,
+    "priceOverIce": 160,
+    "category": "Signature Sips",
+    "image": "1778222529958-Tiramisu-Cold-Brew23-2.jpg"
+  },
+  {
+    "_id": "69fd86126fdf737a7957a00d",
+    "name": "ThreeFold Cream",
+    "description": "Triple the cream, triple the indulgence. Three layers of velvety, cloud-like cream meet a bold espresso base for a drink that's as beautiful to look at as it is to drink. Rich, smooth, and worth every sip.",
+    "priceHot": 145,
+    "priceOverIce": 170,
+    "category": "Signature Sips",
+    "image": "1778222610161-glass-cup-with-dalgona-foamy-coffee-trend_2000x_Fh2ZfAu.webp"
+  },
+  {
+    "_id": "69fd8abc6fdf737a7957a068",
+    "name": "Espresso Shot",
+    "description": "A pure, concentrated shot of our house espresso. Add it to anything for an extra kick.",
+    "priceHot": 40,
+    "priceOverIce": null,
+    "category": "Add-Ons",
+    "image": "1778223804344-kevin-butz-BBFRIGifYQ8-unsplash.webp"
+  },
+  {
+    "_id": "69fd8aed6fdf737a7957a06c",
+    "name": "Syrups",
+    "description": "Sweeten and flavor your drink your way. Ask your barista for available flavors.",
+    "priceHot": 30,
+    "priceOverIce": null,
+    "category": "Add-Ons",
+    "image": "1778223853029-simple-syrups-400x267.jpg"
+  },
+  {
+    "_id": "69fd8b246fdf737a7957a070",
+    "name": "Sauces",
+    "description": "Sweeten and flavor your drink your way. Ask your barista for available flavors.",
+    "priceHot": 40,
+    "priceOverIce": null,
+    "category": "Add-Ons",
+    "image": "1778223908166-intro-1615237740.jpg"
+  },
+  {
+    "_id": "69fd8b636fdf737a7957a074",
+    "name": "Whipped Cream",
+    "description": "A generous cloud of fresh whipped cream on top. Because why not.",
+    "priceHot": 50,
+    "priceOverIce": null,
+    "category": "Add-Ons",
+    "image": "1778223971585-20221205-HowToWhipCream-AmandaSuarez-26-6600ee54f8dd466f9f2f5269d24afcb6.webp"
+  },
+  {
+    "_id": "69fd8c8a6fdf737a7957a088",
+    "name": "Vienna Cream",
+    "description": "Silky, slightly sweetened cream poured over your drink for a smooth, luxurious finish.",
+    "priceHot": 50,
+    "priceOverIce": null,
+    "category": "Add-Ons",
+    "image": "1778224266765-b87e72bacd727bfc4f2f57a289fb112e4ecb0105_1800x1800.webp"
+  },
+  {
+    "_id": "69fd8cdd6fdf737a7957a090",
+    "name": "Jelly",
+    "description": "Chewy, bouncy jelly pieces added to your drink for a fun textural twist.",
+    "priceHot": 20,
+    "priceOverIce": null,
+    "category": "Add-Ons",
+    "image": "1778224349183-Red-Currant-Jelly-Recipe-2.jpg"
+  },
+  {
+    "_id": "6a0a837c230a293131dce4eb",
+    "name": "Long Black ",
+    "description": "A bold and intense double espresso poured over hot water, preserving the rich crema on top. Clean, strong, and unapologetically black — for those who take their coffee seriously",
+    "priceHot": 100,
+    "priceOverIce": 110,
+    "category": "Caffeine Classics",
+    "image": "1779073916293-Nes_ConEco3.0_B2_Article25-WhatIsLongBlackCoffee_Image 6-1066 Ã 970 (1).webp"
+  }
+]

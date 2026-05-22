@@ -1,0 +1,18 @@
+[
+  {
+    "_id": "69f6e7cd28e0aec261dc1ae6",
+    "name": "Admin",
+    "email": "admin@felisas.com",
+    "image": "",
+    "role": "admin",
+    "__v": 0
+  },
+  {
+    "_id": "6a05eb3a106e87a25e6fdb9e",
+    "name": "Jerome",
+    "email": "admin@felisas.comm",
+    "image": "",
+    "role": "admin",
+    "__v": 0
+  }
+]

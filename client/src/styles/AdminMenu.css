@@ -1,0 +1,155 @@
+.admin-page {
+  color: #f5f0e8;
+}
+
+.admin-page__header {
+  margin-bottom: 40px;
+}
+
+.panel-heading-caption {
+  color: #9c8b7a;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.panel-heading-title {
+  font-size: 36px;
+  color: #f5f0e8;
+  font-weight: normal;
+}
+
+.admin-panel-card {
+  background: #120f0d;
+  border: 1px solid rgba(183, 148, 109, 0.14);
+  border-radius: 12px;
+  padding: 36px;
+  margin-bottom: 40px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+.admin-panel-subtitle {
+  color: #c8a96e;
+  font-size: 18px;
+  margin-bottom: 24px;
+  font-weight: normal;
+}
+
+.admin-upload-row {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.admin-image-preview {
+  margin-top: 16px;
+}
+
+.preview-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #3a2010;
+}
+
+.admin-button-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.admin-table-card {
+  background: #120f0d;
+  border: 1px solid rgba(183, 148, 109, 0.14);
+  border-radius: 12px;
+  overflow: hidden;
+  overflow-x: auto;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+.admin-table-header {
+  padding: 20px 28px;
+  border-bottom: 1px solid #3a2010;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-table-title {
+  color: #f5f0e8;
+  font-size: 20px;
+  font-weight: normal;
+}
+
+.admin-badge {
+  background: #5c3317;
+  color: #c8a96e;
+  padding: 2px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+.item-preview-image {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #3a2010;
+}
+
+.item-preview-placeholder {
+  width: 56px;
+  height: 56px;
+  background: #2c1a0e;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.category-pill {
+  background: #2c1a0e;
+  color: #c8a96e;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.price-lines {
+  font-size: 12px;
+}
+
+.admin-action-row {
+  display: flex;
+  gap: 8px;
+}
+
+.highlight-text {
+  color: #c8a96e;
+}
+
+.highlight-text--inverse {
+  color: #f5f0e8;
+}
+
+.admin-error-text {
+  color: #ff6b6b;
+  font-size: 12px;
+  grid-column: 1 / -1;
+}
+
+.admin-addon-hint {
+  color: #c8a96e;
+  background: rgba(200, 169, 110, 0.08);
+  border: 1px solid rgba(200, 169, 110, 0.16);
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 13px;
+  line-height: 1.5;
+}
